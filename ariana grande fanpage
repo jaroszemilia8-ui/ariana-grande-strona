@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ariana Grande — Strona Fanowska</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:#0d001f;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+      padding:40px;
+      background:linear-gradient(to right,#120024,#1f0038);
+    }
+
+    .hero-text{
+      max-width:500px;
+      margin-right:40px;
+    }
+
+    .hero-text h1{
+      font-size:70px;
+      color:#ffb6d9;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 30px;
+      background:#ff69b4;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff85c2;
+    }
+
+    .hero-img{
+      width:400px;
+      border-radius:25px;
+      box-shadow:0 0 25px rgba(255,105,180,0.5);
+    }
+
+    nav{
+      background:#1a0033;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 20px;
+      font-weight:bold;
+    }
+
+    section{
+      padding:80px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    h2{
+      text-align:center;
+      color:#ffb6d9;
+      margin-bottom:40px;
+      font-size:40px;
+    }
+
+    .songs,
+    .albums,
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1c0033;
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.3s;
+      box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+      border-radius:20px;
+      transition:0.3s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+    }
+
+    ul{
+      max-width:700px;
+      margin:auto;
+      font-size:20px;
+    }
+
+    li{
+      margin:15px 0;
+    }
+
+    footer{
+      background:#1a0033;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    @media(max-width:900px){
+
+      header{
+        text-align:center;
+      }
+
+      .hero-text{
+        margin-right:0;
+        margin-bottom:30px;
+      }
+
+      .hero-text h1{
+        font-size:50px;
+      }
+
+      .hero-img{
+        width:90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#bio">Biografia</a>
+  <a href="#songs">Piosenki</a>
+  <a href="#albums">Albumy</a>
+  <a href="#gallery">Galeria</a>
+  <a href="#facts">Ciekawostki</a>
+</nav>
+
+<header>
+
+  <div class="hero-text">
+    <h1>Ariana Grande</h1>
+
+    <p>
+      Ariana Grande to światowej sławy piosenkarka i aktorka.
+      Jej muzyka inspiruje miliony fanów na całym świecie.
+    </p>
+
+    <a href="#bio" class="btn">Dowiedz się więcej</a>
+  </div>
+
+  <img
+    class="hero-img"
+    src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Ariana_Grande_2019_by_Glenn_Francis.jpg"
+    alt="Ariana Grande">
+
+</header>
+
+<section id="bio">
+
+  <h2>Biografia</h2>
+
+  <p style="max-width:900px;margin:auto;text-align:center;font-size:20px;">
+    Ariana Grande urodziła się 26 czerwca 1993 roku w Boca Raton na Florydzie.
+    Karierę zaczęła jako aktorka, ale szybko stała się jedną z największych
+    gwiazd muzyki pop na świecie.
+  </p>
+
+</section>
+
+<section id="songs">
+
+  <h2>Najpopularniejsze piosenki</h2>
+
+  <div class="songs">
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Ariana_Grande_DWT_Dublin_2017.jpg">
+      <div class="card-content">
+        <h3>7 rings</h3>
+        <p>Jeden z największych hitów Ariany Grande.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ariana_Grande_at_the_2016_MTV_VMAs.jpg">
+      <div class="card-content">
+        <h3>thank u, next</h3>
+        <p>Popularna piosenka o relacjach i doświadczeniach.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ariana_Grande_2015.jpg">
+      <div class="card-content">
+        <h3>Into You</h3>
+        <p>Hit z albumu Dangerous Woman.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="albums">
+
+  <h2>Albumy</h2>
+
+  <div class="albums">
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Ariana_Grande_2013.jpg">
+      <div class="card-content">
+        <h3>Yours Truly</h3>
+        <p>Debiutancki album z 2013 roku.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Ariana_Grande_2019_by_Glenn_Francis.jpg">
+      <div class="card-content">
+        <h3>Sweetener</h3>
+        <p>Album, który zdobył ogromną popularność.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Ariana_Grande_DWT_Dublin_2017.jpg">
+      <div class="card-content">
+        <h3>Positions</h3>
+        <p>Nowoczesny album wydany w 2020 roku.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="gallery">
+
+  <h2>Galeria zdjęć</h2>
+
+  <div class="gallery">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Ariana_Grande_2019_by_Glenn_Francis.jpg">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Ariana_Grande_DWT_Dublin_2017.jpg">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ariana_Grande_at_the_2016_MTV_VMAs.jpg">
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ariana_Grande_2015.jpg">
+
+  </div>
+
+</section>
+
+<section id="facts">
+
+  <h2>Ciekawostki</h2>
+
+  <ul>
+    <li>Ariana Grande kocha zwierzęta.</li>
+    <li>Jej znakiem rozpoznawczym jest wysoki kucyk.</li>
+    <li>Zdobyła wiele nagród muzycznych.</li>
+    <li>Jest jedną z najpopularniejszych piosenkarek pop.</li>
+    <li>Ma miliony fanów na całym świecie.</li>
+  </ul>
+
+</section>
+
+<footer>
+  <p>Strona wykonana na informatykę 💜</p>
+</footer>
+
+</body>
+</html>
